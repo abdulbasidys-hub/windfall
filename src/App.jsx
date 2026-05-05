@@ -254,7 +254,7 @@ export default function App() {
       {/* MAIN */}
       <main style={{ maxWidth: 980, margin: "0 auto", padding: "110px 24px 72px" }}>
 
-        {/* HERO */}
+        {/* HErO */}
         <div style={{ textAlign: "center", marginBottom: 56 }}>
           <p style={{
             fontFamily: "'Bebas Neue', sans-serif", fontSize: 11,
